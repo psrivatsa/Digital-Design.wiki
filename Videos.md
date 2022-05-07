@@ -26,3 +26,5 @@ HLS (Playlist of 17 videos)
 https://www.youtube.com/playlist?list=PLaSdxhHqai297kZbsvZgu9WCya6aTU7_N
 
 https://www.youtube.com/playlist?list=PLaSdxhHqai290LLPP54clJelYCTB0fz-q
+
+Multi Voltage Design - https://www.youtube.com/watch?v=uwb_cttpf1I&t=248s
